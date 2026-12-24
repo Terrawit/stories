@@ -10,7 +10,7 @@ compatibility_date = "2026-01-01"
 ADMIN_LOGIN = "FallenPad"
 
 # Ваш GitHub-репозиторий со статическим сайтом.
-GITHUB_OWNER = "your-github-login"
+GITHUB_OWNER = "Terrawit"
 GITHUB_REPO = "stories"
 GITHUB_BRANCH = "main"
 GITHUB_DATA_PATH = "data/stories.json"
@@ -19,7 +19,7 @@ GITHUB_UPLOAD_DIR = "assets/uploads"
 # Откуда браузеру разрешено обращаться к Worker (origin без пути и без / в конце).
 # Это адрес вашего GitHub Pages: https://your-github-login.github.io
 # Локальный просмотр через python -m http.server тоже разрешён.
-ALLOWED_ORIGINS = "https://your-github-login.github.io,http://localhost:8000,http://127.0.0.1:8000"
+ALLOWED_ORIGINS = "https://terrawit.github.io,http://localhost:8000,http://127.0.0.1:8000"
 
 # Срок жизни сессии в часах (1–168).
 SESSION_TTL_HOURS = "12"
