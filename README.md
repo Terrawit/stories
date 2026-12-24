@@ -8,6 +8,15 @@
 Браузер → admin.html на GitHub Pages → HTTPS → Cloudflare Worker → GitHub API → коммит → GitHub Pages
 ```
 
+## Текущее размещение
+
+- Сайт: <https://terrawit.github.io/stories/>
+- Админка: <https://terrawit.github.io/stories/admin.html>
+- Репозиторий: <https://github.com/Terrawit/stories>
+- Cloudflare Worker: `https://stories-admin.terrawit-stories.workers.dev`
+
+Вход в админку: логин `FallenPad`, пароль находится только в секрете Worker `ADMIN_PASSWORD`. GitHub-токен и ключ сессии также хранятся только в секретах Worker.
+
 > В проекте нет демо-историй: `data/stories.json` пустой. Первую историю вы добавите через админку уже после настройки Worker.
 
 ## 1. Загрузить сайт на GitHub
