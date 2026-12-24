@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>История — Истории</title>
+  <meta name="description" content="История из личного журнала текстов и фотографий.">
+  <meta name="theme-color" content="#101114">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="История — Истории">
+  <meta property="og:description" content="История из личного журнала текстов и фотографий.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        var savedTheme = localStorage.getItem('stories-theme-v2');
+        root.dataset.theme = savedTheme === 'light' ? 'light' : 'dark';
+        var savedLang = localStorage.getItem('stories-lang');
+        if (savedLang === 'ru' || savedLang === 'en') root.lang = savedLang;
+      } catch (error) {}
+      root.classList.add('js');
+    })();
+  </script>
+  <script src="js/site.js" defer></script>
+</head>
+<body id="top" data-page="story">
+  <a class="skip-link" href="#main" data-i18n="skip">Перейти к содержимому</a>
+
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" data-i18n-aria="brandAria" aria-label="Истории — на главную">
+        <span class="brand__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5c2.7-.7 5.3-.4 8 1.6 2.7-2 5.3-2.3 8-1.6v12.6c-2.7-.7-5.3-.4-8 1.6-2.7-2-5.3-2.3-8-1.6Z"/><path d="M12 7.1v12.6"/></svg></span>
+        <span class="brand__word" data-i18n="brandWord">Истории</span><span class="brand__mark" aria-hidden="true">.</span>
+      </a>
+
+      <nav class="primary-nav" data-i18n-aria="navLabel" aria-label="Основная навигация">
+        <a class="primary-nav__link is-active" href="index.html" aria-current="location" data-i18n="navFeed">Лента</a>
+        <a class="primary-nav__link" href="index.html#stories" data-i18n="navStories">Все истории</a>
+        <a class="primary-nav__link" href="index.html#about" data-i18n="navAbout">О журнале</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" data-i18n-aria="langLabel" aria-label="Язык сайта">
+          <button class="lang-switch__btn" type="button" data-lang="ru" lang="ru" aria-pressed="true" aria-label="Русский язык">RU</button>
+          <button class="lang-switch__btn" type="button" data-lang="en" lang="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" role="switch" aria-checked="true" aria-label="Тёмная тема" title="Тёмная тема">
+          <span class="theme-toggle__track" aria-hidden="true">
+            <span class="theme-toggle__thumb"></span>
+            <svg class="theme-toggle__icon theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+            <svg class="theme-toggle__icon theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 14.2A8.4 8.4 0 0 1 9.8 3.8a8.5 8.5 0 1 0 10.4 10.4Z"/></svg>
+          </span>
+        </button>
+        <a class="header-admin" href="admin.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10"/></svg>
+          <span data-i18n="headerAdmin">Админка</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Открыть меню" aria-controls="mobile-nav" aria-expanded="false">
+          <span class="menu-toggle__box" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true" inert>
+      <nav class="mobile-nav__list" data-i18n-aria="mobileNavLabel" aria-label="Мобильная навигация">
+        <a class="mobile-nav__link" href="index.html"><span class="mobile-nav__num">01</span><span class="mobile-nav__text" data-i18n="navFeed">Лента</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="mobile-nav__link" href="index.html#stories"><span class="mobile-nav__num">02</span><span class="mobile-nav__text" data-i18n="navStories">Все истории</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="mobile-nav__link" href="index.html#about"><span class="mobile-nav__num">03</span><span class="mobile-nav__text" data-i18n="navAbout">О журнале</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="mobile-nav__link" href="admin.html"><span class="mobile-nav__num">04</span><span class="mobile-nav__text" data-i18n="navAdmin">Вход для автора</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="reader-state" id="readerLoading" role="status" aria-live="polite">
+      <span class="reader-state__spinner" aria-hidden="true"></span>
+      <p class="reader-state__kicker" data-i18n="readerLoading">Загружаем историю…</p>
+    </div>
+
+    <article class="reader" id="readerArticle" hidden>
+      <header class="reader__hero">
+        <div class="container">
+          <a class="reader__back" href="index.html#stories"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span data-i18n="readerBack">Все истории</span></a>
+          <div class="reader__meta">
+            <time id="readerDate"></time>
+            <span class="reader__meta-dot" aria-hidden="true"></span>
+            <span id="readerReadTime"></span>
+          </div>
+          <h1 class="reader__title" id="readerTitle"></h1>
+          <p class="reader__excerpt" id="readerExcerpt"></p>
+        </div>
+      </header>
+
+      <div class="container">
+        <figure class="reader__cover" id="readerCover" hidden>
+          <div id="readerCoverMedia"></div>
+        </figure>
+      </div>
+
+      <div class="reader__blocks" id="readerBlocks"></div>
+
+      <footer class="reader__end">
+        <a class="reader__back reader__back--end" href="index.html#stories"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span data-i18n="readerAll">Все истории</span></a>
+        <span class="reader__end-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.5 9.5L24 12l-9.5 2.5L12 24l-2.5-9.5L0 12l9.5-2.5L12 0z"/></svg><span data-i18n="readerEnd">Конец истории</span></span>
+      </footer>
+    </article>
+
+    <div class="reader-state" id="readerError" role="alert" hidden>
+      <p class="reader-state__kicker" id="readerErrorKicker" data-i18n="readerErrorKicker">Ошибка</p>
+      <h1 class="reader-state__title" id="readerErrorTitle" data-i18n="readerNotFoundTitle">История не найдена</h1>
+      <p class="reader-state__text" id="readerErrorText" data-i18n="readerNotFoundText">Возможно, её ещё не опубликовали или ссылка устарела.</p>
+      <div class="reader-state__actions">
+        <a class="btn btn--accent" href="index.html#stories">
+          <span data-i18n="readerBackHome">На главную</span>
+          <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <button class="btn btn--ink" id="retryStory" type="button" hidden>
+          <span data-i18n="retry">Попробовать снова</span>
+          <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 6.3M20 4v7h-7"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="brand" href="index.html" data-i18n-aria="brandAria" aria-label="Истории — на главную">
+          <span class="brand__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5c2.7-.7 5.3-.4 8 1.6 2.7-2 5.3-2.3 8-1.6v12.6c-2.7-.7-5.3-.4-8 1.6-2.7-2-5.3-2.3-8-1.6Z"/><path d="M12 7.1v12.6"/></svg></span>
+          <span class="brand__word" data-i18n="brandWord">Истории</span><span class="brand__mark" aria-hidden="true">.</span>
+        </a>
+        <p data-i18n="footerTagline">Тексты и кадры, которые хочется сохранить.</p>
+      </div>
+      <div class="site-footer__side">
+        <span data-i18n="footerRights">© 2026 Истории.</span>
+        <a class="site-footer__link" href="admin.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10"/></svg><span data-i18n="footerAdmin">Вход для автора</span></a>
+        <a class="site-footer__link" href="#top"><span data-i18n="backToTop">Наверх</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M6 10l6-6 6 6"/></svg></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

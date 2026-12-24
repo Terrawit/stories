@@ -1,0 +1,13 @@
+# Скопируйте в .dev.vars для локального запуска `npx wrangler dev`.
+# Файл .dev.vars добавлен в .gitignore — не коммитьте его.
+ADMIN_LOGIN=FallenPad
+ADMIN_PASSWORD=впишите_пароль_админки
+GITHUB_TOKEN=github_pat_вставьте_токен
+SESSION_SECRET=длинная_случайная_строка_минимум_16_символов
+GITHUB_OWNER=your-github-login
+GITHUB_REPO=stories
+GITHUB_BRANCH=main
+GITHUB_DATA_PATH=data/stories.json
+GITHUB_UPLOAD_DIR=assets/uploads
+ALLOWED_ORIGINS=http://localhost:8000,http://127.0.0.1:8000
+SESSION_TTL_HOURS=12

@@ -1,0 +1,33 @@
+# Настройки Cloudflare Worker «stories-admin».
+# Перед деплоем замените your-github-login и имя репозитория на свои.
+
+name = "stories-admin"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Логин в админку. Пароль хранится отдельно — как секрет ADMIN_PASSWORD.
+ADMIN_LOGIN = "FallenPad"
+
+# Ваш GitHub-репозиторий со статическим сайтом.
+GITHUB_OWNER = "your-github-login"
+GITHUB_REPO = "stories"
+GITHUB_BRANCH = "main"
+GITHUB_DATA_PATH = "data/stories.json"
+GITHUB_UPLOAD_DIR = "assets/uploads"
+
+# Откуда браузеру разрешено обращаться к Worker (origin без пути и без / в конце).
+# Это адрес вашего GitHub Pages: https://your-github-login.github.io
+# Локальный просмотр через python -m http.server тоже разрешён.
+ALLOWED_ORIGINS = "https://your-github-login.github.io,http://localhost:8000,http://127.0.0.1:8000"
+
+# Срок жизни сессии в часах (1–168).
+SESSION_TTL_HOURS = "12"
+
+# Секреты НЕ пишите в этот файл. Задайте их командами:
+#   npx wrangler secret put ADMIN_PASSWORD
+#   npx wrangler secret put GITHUB_TOKEN
+#   npx wrangler secret put SESSION_SECRET
+# ADMIN_PASSWORD  — пароль для входа в админку.
+# GITHUB_TOKEN    — fine-grained token GitHub с правом Contents: Read and write.
+# SESSION_SECRET  — длинная случайная строка для подписи сессий (минимум 16 символов).
