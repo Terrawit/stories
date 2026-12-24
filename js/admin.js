@@ -424,6 +424,7 @@
         state.token = login.token;
         state.username = login.username || username;
         rememberSession(login.token);
+        els.authPassword.value = '';
       }
       state.authenticated = true;
       var remote = await loadRemoteStories();
